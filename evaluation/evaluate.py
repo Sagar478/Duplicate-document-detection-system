@@ -1,4 +1,4 @@
-"""Reproduce the text-similarity evaluation in the thesis (Tables 5.2 and 5.6).
+"""Reproduce the text-similarity evaluation in the thesis (Tables 5.2 and 5.5).
 
 Run from the repository root:
     python evaluation/evaluate.py
@@ -61,7 +61,7 @@ def main():
         print()
 
     scores = {frozenset(p): similarity(texts[p[0]], texts[p[1]], False) for p in pairs}
-    print("Threshold sweep (Table 5.6, autojunk off):")
+    print("Threshold sweep (Table 5.5, autojunk off):")
     print(f"  {'threshold':>9} {'reported':>8} {'correct':>7} {'precision':>9} {'recall':>7} {'F1':>6}")
     for t in THRESHOLDS:
         reported = {p for p, s in scores.items() if s >= t}

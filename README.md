@@ -6,7 +6,7 @@ dashboard. All analysis runs on your own computer.
 
 > **For markers:** run it locally as described in *Install and run*. Locally there is **no file size limit** and all
 > features (local folders, Google Drive, Storage Comparison, video playback) are available. The 100 MB limit and the
-> other restrictions described under *Online demo* apply only to the hosted demo used for user testing.
+> other restrictions described under *Online demo* apply only to the hosted demo.
 >
 > **Versions:** tag `v1.0-evaluation` is the code that produced the evaluation results in the thesis;
 > tag `v1.1-online` adds the hosted demo (per-visitor Google sign-in) and two memory fixes found during deployment.
@@ -61,7 +61,7 @@ temporary folder on the server, analyses it, and deletes it when the visitor cli
 Storage Comparison are hidden because they only make sense on the user's own computer.
 
 1. Google Cloud Console -> APIs & Services -> enable the **Google Drive API**.
-2. OAuth consent screen: user type *External*, publishing status **Testing**, and add each tester's Google address under
+2. OAuth consent screen: user type *External*, publishing status **Testing**, and add each user's Google address under
    **Test users** (up to 100). Google shows an "unverified app" warning because `drive.readonly` is a restricted scope.
 3. Credentials -> **Create OAuth client ID -> Web application**. Under *Authorised redirect URIs* add the exact address of
    the Render app (for example `https://docdetect.onrender.com`, no trailing slash).
